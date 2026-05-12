@@ -208,3 +208,4 @@ export const getOpacityByScore = (score: number): number => {
   // opacity from 0.5 to 1
   return 0.5 + (score / 100) * 0.5;
 };
+// fix later
